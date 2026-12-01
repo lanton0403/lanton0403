@@ -1,46 +1,55 @@
 # Hi, I'm Ton That Buu Lan 👋
 
-### Computer Engineering Student | Aspiring Web Application Penetration Tester
+### Computer Engineering Student | Networking & Cybersecurity
 
-I'm a third-year Computer Engineering student at **Ho Chi Minh City University of Technology (HCMUT)**, interested in cybersecurity, particularly **Web Application Security and Penetration Testing**.
+I'm a third-year Computer Engineering student at Ho Chi Minh City University of Technology (HCMUT), interested in networking, infrastructure, and cybersecurity.
 
-I'm currently building my skills through hands-on security labs, personal projects, and academic coursework.
+I'm developing my technical skills through academic projects, hands-on labs, and independent learning, with a focus on understanding how systems and networks are designed, secured, and monitored.
 
 ### 🎯 Areas of Interest
-- Web Application Penetration Testing
-- OWASP Top 10
-- Vulnerability Assessment
-- Network Security
+
+- Network & Infrastructure Security
+- Security Operations and Monitoring
+- Cryptography & Secure Communication
+- Web Application Security
 
 ### 🛠️ Technical Skills
 
-**Programming**
+Programming
 - Python, C/C++
 
-**Security Tools**
-- Burp Suite
-- Nmap
-- Gobuster
-- Wireshark
+Networking & Security
+- TCP/IP, IPv4 Subnetting
+- Nmap, Wireshark, Burp Suite
+- pfSense, Suricata, Wazuh
 
-**Environment & Tools**
+Systems & Tools
 - Linux, Kali Linux
+- GNS3, VMware
 - Git, GitHub
 
-### 📚 Currently Learning
-- Web Application Security
-- Authentication & Session Management
-- SQL Injection, Cross-Site Scripting (XSS)
-- Broken Access Control
-- OWASP Top 10
+### 🚀 Projects
 
-### 🚀 Projects & Hands-on Experience
-- **Web Security Labs:** Practicing web vulnerabilities and learning penetration testing methodologies through authorized platforms.
-- **AIoT Adaptive HVAC System:** Contributed to a Python-based simulation environment and reinforcement learning agent for an adaptive HVAC control project. Finalist – Future Impact Challenge, Bach Khoa Innovation 2026.
+- Enterprise Network Defense Lab: Built and refined a multi-zone network security lab using GNS3 and pfSense, incorporating firewall policies, OpenVPN remote access, Suricata intrusion detection, and Wazuh security monitoring.
+
+- PKI & E2EE: Developing a Python-based project exploring Public Key Infrastructure (PKI), end-to-end encryption, and protection against Man-in-the-Middle (MITM) attacks.
+
+### 📚 Currently Learning
+
+- Security Operations and Incident Analysis
+- Network Traffic Analysis
+- Linux System Administration
+- Web Application Security
+
+### 🏆 Achievements
+
+- Finalist – Future Impact Challenge, Bach Khoa Innovation 2026
+- Exchange Scholarship Recipient – OTH Regensburg, Germany
 
 ### 📫 Connect With Me
+
 - Email: tonthatbuulan0403@gmail.com
 
 ---
 
-*Always learning, building, and exploring cybersecurity.*
+Always learning, building, and exploring technology.
