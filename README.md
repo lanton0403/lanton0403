@@ -46,4 +46,4 @@ I'm a third-year Computer Engineering student at Ho Chi Minh City University of 
 ## Connect With Me
 
 - Email: tonthatbuulan0403@gmail.com
-- Linkedin: https://www.linkedin.com/in/tonthatbuulan/
+- LinkedIn: https://www.linkedin.com/in/tonthatbuulan/
